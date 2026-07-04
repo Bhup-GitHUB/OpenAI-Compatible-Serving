@@ -1,0 +1,17 @@
+{
+  "name": "openai-compatible-serving",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/server.ts",
+    "dev": "bun --watch src/server.ts",
+    "demo": "bun run demo/client.ts"
+  },
+  "dependencies": {
+    "hono": "^4.6.3",
+    "openai": "^4.67.3"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.1.10"
+  }
+}
